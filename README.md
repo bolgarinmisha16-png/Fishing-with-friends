@@ -1,2 +1,3 @@
 # Fishing-with-friends
-A two-player browser fishing treasure game
+A two-player browser fishing treasure game in 3d
+players can run and fishing#
